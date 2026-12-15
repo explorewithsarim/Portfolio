@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <title>Muhammad Sarim | Full-Stack Developer &amp; SaaS Builder</title>
+    <meta
+      name="description"
+      content="Muhammad Sarim is a Karachi-based Full-Stack MERN Developer building modern websites, business management systems, and scalable SaaS applications."
+    />
+    <meta
+      name="keywords"
+      content="Muhammad Sarim, Full-Stack Developer, MERN Stack Developer, SaaS Builder, React Developer, Node.js Developer, Karachi Pakistan, Web Developer Portfolio"
+    />
+    <meta name="author" content="Muhammad Sarim" />
+    <meta name="theme-color" content="#070B14" />
+    <link rel="canonical" href="https://sarimsportfolio.netlify.app/" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sarimsportfolio.netlify.app/" />
+    <meta property="og:title" content="Muhammad Sarim | Full-Stack Developer &amp; SaaS Builder" />
+    <meta
+      property="og:description"
+      content="Muhammad Sarim is a Karachi-based Full-Stack MERN Developer building modern websites, business management systems, and scalable SaaS applications."
+    />
+    <meta property="og:site_name" content="SARIM.DEV" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Muhammad Sarim | Full-Stack Developer &amp; SaaS Builder" />
+    <meta
+      name="twitter:description"
+      content="Muhammad Sarim is a Karachi-based Full-Stack MERN Developer building modern websites, business management systems, and scalable SaaS applications."
+    />
+
+    <!-- Typography -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Theme initialization to avoid FOUC -->
+    <script>
+      (function () {
+        try {
+          var saved = localStorage.getItem('sarim-theme');
+          var root = document.documentElement;
+          if (saved === 'light') {
+            root.classList.remove('dark');
+          } else {
+            root.classList.add('dark');
+          }
+        } catch (e) {
+          document.documentElement.classList.add('dark');
+        }
+      })();
+    </script>
+  </head>
+  <body class="bg-slate-50 text-slate-900 dark:bg-[#070B14] dark:text-slate-100 antialiased selection:bg-[#F97316]/25 selection:text-[#F97316]">
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
