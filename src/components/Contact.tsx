@@ -135,7 +135,7 @@ export function Contact() {
                         WhatsApp Contact
                       </p>
                       <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
-                        Placeholder: configure WHATSAPP_NUMBER
+                       03123461234
                       </p>
                     </div>
                   </div>
@@ -247,7 +247,7 @@ export function Contact() {
                         LinkedIn Profile
                       </p>
                       <p className="font-mono text-xs text-slate-500 dark:text-slate-400">
-                        Placeholder: configure LINKEDIN_URL
+                        linkedin.com/in/codewithsarim/
                       </p>
                     </div>
                   </div>
